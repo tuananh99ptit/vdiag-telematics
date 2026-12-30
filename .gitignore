@@ -1,0 +1,13 @@
+build/
+build-*/
+compile_commands.json
+*.o
+*.a
+*.so
+*.db
+*.db-wal
+*.db-shm
+certs/*.key
+certs/*.srl
+.vscode/
+.idea/
